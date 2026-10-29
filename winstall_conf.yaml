@@ -1,6 +1,4 @@
-PRJNAME="wError"
-#PREINST=<exec-file>
-POSTINST="share/winstall_postinstall.sh"
-PREFIX="/usr/local"
-VERSION=auto
-#DEPS_LIST=auto
+PRJNAME: "wError"
+POSTINST: "share/winstall_postinstall.sh"
+PREFIX:   "/usr/local"
+VERSION:  "auto"
