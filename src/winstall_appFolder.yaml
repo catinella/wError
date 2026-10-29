@@ -1,0 +1,22 @@
+
+- message: "Header files"
+  build: "make all"
+  clean: "make cleanall" 
+  install:
+    source: "*.h"
+    target: "include/wError"
+    beforeCopy:
+    afterCopy:
+      CHMOD="644"
+      CHOWN="root"
+
+- message: "Libraries"
+  build: "make all"
+  clean: "make cleanall" 
+  install:
+    source: "libwError.so libwError.a"
+    target: "lib"
+    beforeCopy:
+    afterCopy:
+      CHMOD="644"
+      CHOWN="root"
