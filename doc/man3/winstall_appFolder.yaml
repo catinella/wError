@@ -1,0 +1,6 @@
+- message: "Manpages"
+  source:  "*.3"
+  target:  "share/man/man3"
+  afterCopy:
+    CHMOD="644"
+    CHOWN="root"

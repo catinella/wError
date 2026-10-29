@@ -1,0 +1,8 @@
+- message: "Conf file for PKGconfig tool"
+  build:   "make all"
+  clean:   "make cleanall"
+  source:  "wError.pc"
+  target:  "lib/pkgconfig"
+  afterCopy:
+    CHMOD="644"
+    CHOWN="root"
