@@ -1,10 +1,12 @@
 
 - message: "Header files"
-  build: "make all"
-  clean: "make cleanall" 
   install:
     source: "*.h"
-    target: "include/wError"
+    target:
+      - value: "include/wError"
+        os-id: posix
+      - value: "include"
+        os-id: windows
     beforeCopy:
     afterCopy:
       CHMOD="644"
@@ -14,7 +16,9 @@
   build: "make all"
   clean: "make cleanall" 
   install:
-    source: "libwError.so libwError.a"
+    source:
+      - value: "libwError.so libwError.a"
+        os-id: posix
     target: "lib"
     beforeCopy:
     afterCopy:
