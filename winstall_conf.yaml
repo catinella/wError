@@ -1,4 +1,10 @@
-PRJNAME: "wError"
-POSTINST: "share/winstall_postinstall.sh"
-PREFIX:   "/usr/local"
-VERSION:  "auto"
+prjName: "wError"
+postInstScript:
+    - value: "share/winstall_postinstall.sh"
+      os-id: posix
+prefix:
+    - value: "/usr/local"
+      os-id: posix
+    - value: "C:/Program Files/wError"
+      os-id: nt
+version: "auto"
