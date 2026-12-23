@@ -4,9 +4,9 @@
     source: "*.h"
     target:
       - value: "include/wError"
-        os-id: posix
+        os-id: "posix"
       - value: "include"
-        os-id: windows
+        os-id: "windows"
     beforeCopy:
     afterCopy:
       CHMOD="644"
@@ -18,7 +18,9 @@
   install:
     source:
       - value: "libwError.so libwError.a"
-        os-id: posix
+        os-id: "posix"
+      - value: "libwError.dll"
+        os-id: "windows"
     target: "lib"
     beforeCopy:
     afterCopy:
