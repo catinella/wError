@@ -1,6 +1,11 @@
 - message: "Manpages"
-  source:  "*.3"
-  target:  "share/man/man3"
-  afterCopy:
-    CHMOD="644"
-    CHOWN="root"
+  install:
+    source:
+      - value: "*.3"
+	  os-id: "posix"
+    target:
+      - value: "share/man/man3"
+	  os-id: "posix"
+    afterCopy:
+      - CHMOD="644"
+      - CHOWN="root"
