@@ -17,7 +17,7 @@
   clean: "make cleanall" 
   install:
     source:
-      - value: "libwError.so libwError.a"
+      - value: "libwError.so,libwError.a"
         os-id: "posix"
       - value: "libwError.dll"
         os-id: "windows"
