@@ -2,10 +2,10 @@
   install:
     source:
       - value: "*.3"
-	  os-id: "posix"
+        os-id: "posix"
     target:
       - value: "share/man/man3"
-	  os-id: "posix"
+        os-id: "posix"
     afterCopy:
       - CHMOD="644"
       - CHOWN="root"
